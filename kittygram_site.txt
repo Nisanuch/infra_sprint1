@@ -1,0 +1,5 @@
+IP: IP_СЕРВЕРА;
+name_taski: https://TASKI_ДОМЕН;
+name_kittygram: https://KITTY_ДОМЕН;
+login: ЛОГИН_СУПЕРПОЛЬЗОВАТЕЛЯ;
+password: ПАРОЛЬ_СУПЕРПОЛЬЗОВАТЕЛЯ;
